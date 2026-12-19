@@ -224,3 +224,6 @@ __marimo__/
 
 # Local OCR test images
 backend/test_images/
+
+# Frontend dependencies
+frontend/node_modules/
